@@ -1,5 +1,7 @@
 # سياسة الخصوصية — تطبيق «ذكر وحكاية» / Privacy Policy — Zikr Wa Hikaya App
 
+المطوّر / Developer: إبراهيم عبد النبي عطية محمد رشوان — Ibrahim Abdelnabi Ateya Mohamed Rashwan
+
 ## بالعربية
 آخر تحديث: نوفمبر ٢٠٢٦
 
