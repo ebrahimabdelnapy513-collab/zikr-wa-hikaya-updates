@@ -13,6 +13,5 @@ Independent Android app developer based in Alexandria, Egypt.
 
 An Islamic Android app developed by **Ibrahim Abdelnabi Ateya Mohamed Rashwan**: the full Quran (imaged Madina Mushaf + Uthmani text), recitations by 244 reciters, an adhan library, morning & evening adhkar, ruqyah, prayer times with adhan alerts, a prayer tracker, a zakat calculator, the 99 Names, and a daily hadith.
 
-- App on APKPure: https://apkpure.com/p/com.zikrwahekaya.app
 - Privacy Policy / سياسة الخصوصية: [privacy-policy.md](privacy-policy.md)
 - Contact: ebrahim.abdelnapy513@gmail.com
