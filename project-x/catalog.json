@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T10:01:54.460Z",
+  "updatedAt": "2026-12-12T10:02:08.478Z",
   "categories": [
     "دراما",
     "أكشن",
@@ -27,7 +27,7 @@
       "rightsHolder": "Blender Foundation — رخصة Creative Commons BY 3.0 (Archive.org)",
       "licenseStart": "2026-12-12",
       "licenseEnd": "2027-12-12",
-      "visible": true,
+      "visible": false,
       "featured": true,
       "seasons": []
     }
