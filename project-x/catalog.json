@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T10:02:08.478Z",
+  "updatedAt": "2026-12-12T10:02:32.929Z",
   "categories": [
     "دراما",
     "أكشن",
@@ -13,25 +13,7 @@
     "أطفال",
     "وثائقي"
   ],
-  "items": [
-    {
-      "id": "test-big-buck-bunny",
-      "type": "movie",
-      "title": "Big Buck Bunny — فيلم اختبار اللوحة (معدّل)",
-      "category": "كوميديا",
-      "year": 2008,
-      "duration": "10 دقائق",
-      "description": "فيلم مفتوح من Blender Foundation، يُستخدم هنا لاختبار دورة النشر فقط وسيُحذف في نهاية الاختبار.",
-      "posterUrl": "https://archive.org/download/BigBuckBunny_124/__ia_thumb.jpg",
-      "streamUrl": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4",
-      "rightsHolder": "Blender Foundation — رخصة Creative Commons BY 3.0 (Archive.org)",
-      "licenseStart": "2026-12-12",
-      "licenseEnd": "2027-12-12",
-      "visible": false,
-      "featured": true,
-      "seasons": []
-    }
-  ],
+  "items": [],
   "channels": [],
   "matches": []
 }
